@@ -10,7 +10,7 @@
 
 [1. 有手就行的接法](https://github.com/Autokaka/refined_video_player/wiki/%E6%9C%89%E6%89%8B%E5%B0%B1%E8%A1%8C%E7%9A%84%E6%8E%A5%E6%B3%95)
 
-[2. RefinedVideoPlayer的指挥官: RVPController]()
+[2. RefinedVideoPlayer的指挥官: RVPController](https://github.com/Autokaka/refined_video_player/wiki/RefinedVideoPlayer%E7%9A%84%E6%8C%87%E6%8C%A5%E5%AE%98:-RVPController)
 
 [3. 不用setState也能刷新视图的ValueNotifier和洞察一切的ValueListenableBuilder]()
 
